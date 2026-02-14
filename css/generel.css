@@ -1,0 +1,174 @@
+@font-face {
+  font-family: "Chango";
+  src: url("/fonts/chango.woff2") format(woff2);
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat.woff2") format(woff2);
+}
+
+body {
+  background-color: #ffe4fa;
+}
+body {
+  margin: 0;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+
+p {
+  color: #002423;
+  font-family: sans-serif;
+
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.6;
+}
+h1 {
+  color: #002423;
+  font-family: "Chango", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(26px, 6vw, 42px);
+}
+h2 {
+  font-family: "Montserrat", sans-serif;
+
+  color: #002423;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+
+h3 {
+  font-family: "Montserrat", sans-serif;
+
+  color: #002423;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  border-bottom: 1px solid #002423;
+  display: inline-block;
+}
+
+figcaption {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 9px;
+  margin-top: 5px;
+  text-align: left;
+}
+/* ===== Topmenu ===== */
+.topmenu {
+  background-color: #002423;
+  padding: 15px;
+  width: 100%;
+}
+.topmenu ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  font-family: "Chango", sans-serif;
+  font-style: normal;
+  font-size: 12px;
+}
+.topmenu li {
+  border-right: 1px solid #ffe4fa;
+  padding: 0 15px;
+}
+.topmenu li:last-child {
+  border-right: none;
+}
+
+.topmenu li a {
+  color: #ffe4fa;
+  text-decoration: none;
+  font-weight: bold;
+}
+.topmenu li a:hover {
+  text-decoration: underline;
+  color: #d9bfd4;
+}
+
+/* ===== Topmenu ===== */
+
+/* ===== Knap ===== */
+.knap {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: #002423;
+  border-color: #d9bfd4;
+  border-style: solid;
+  border-width: 10px;
+  border-radius: 120px;
+  padding: 20px 20px;
+  margin-bottom: 50px;
+}
+.knap a {
+  color: #ffe4fa;
+  font-family: "Chango", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 9px;
+}
+.knap a:hover {
+  color: #d9bfd4;
+}
+/* ===== Knap ===== */
+
+/* ===== Stats ===== */
+
+dt {
+  color: #002423;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  border-bottom: 1.5px solid #002423;
+  display: inline-block;
+}
+
+dd {
+  color: #002423;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 1.5em;
+}
+
+/* .Stats {
+  color: #002423;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 1.5em;
+}
+
+.Stats ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+} */
+
+/* h3 {
+  color: #002423;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  border-bottom: 1.5px solid #002423;
+  display: inline-block;
+} */
+
+/* ===== Stats ===== */
